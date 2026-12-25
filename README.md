@@ -2,6 +2,14 @@
 
 This optional Magento 2 module adds the official Paytrail hosted payment page to KramKit Checkout. Shoppers choose Paytrail in Magento and choose their bank, card, or other eligible payment method on Paytrail's page. The official Paytrail plugin creates the payment and manages the return, callback, and order status. [Paytrail for Adobe Commerce](https://github.com/paytrail/paytrail-for-adobe-commerce#usage) · [Paytrail payment methods](https://www.paytrail.com/en/payment-methods)
 
+## Install with Composer
+
+This release candidate is for staging and provider sandbox testing. From your staging Magento project root, install the exact candidate with Composer.
+
+```sh
+composer require 'kramkit/module-checkout-paytrail:0.1.0-rc.1'
+```
+
 ## Requirements and setup
 
 1. Install `paytrail/paytrail-for-adobe-commerce:~2.3.2` and KramKit Checkout 0.6.2 or a later 0.6 release. Install `kramkit/module-checkout-paytrail` through your Magento release process, or extract the module into `app/code/KramKit/CheckoutPaytrail`.
